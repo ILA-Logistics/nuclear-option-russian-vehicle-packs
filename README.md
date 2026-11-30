@@ -2,22 +2,23 @@
 
 Two standalone BepInEx mod packs that add Russian jets and helicopters to Nuclear Option. Install either one, or both. They share no files, so they won't conflict.
 
-**Latest release: [v1.0](https://github.com/ILA-Logistics/nuclear-option-russian-vehicle-packs/releases/tag/v1.0)**
+**Latest release: [v1.1](https://github.com/ILA-Logistics/nuclear-option-russian-vehicle-packs/releases/tag/v1.1)**
 
 > **Beta, untested in game.** Back up your `BepInEx/plugins` and `BepInEx/config` folders before installing.
 
-## What's new in v1.0
-- Eight Russian jets and four helicopters, each a visual model swap that keeps the flight model and hitbox of its base aircraft.
-- Animated control surfaces on every jet, and 8° rotor cyclic disc tilt on every helicopter.
-- Advanced FCS kit (Revoker FCS 1.8.6) compiled into every fighter jet's own plugin DLL. Not on the Su-25, and not on the helicopters.
-- Weapon stations on every jet and on the Mi-8, Mi-24 and Ka-50. The Ka-27 has none.
+## What's new in v1.1
+- **Added the Ka-52 Alligator** to the helos pack: coaxial rotors with cyclic, animated retractable gear, 6 stub-wing stations, and the base gun as its side cannon.
+- **Added the Mi-28N Havoc** to the helos pack: main-rotor cyclic, fixed gear (as on the real aircraft), 4 stub-wing stations, and a chin turret that follows the gun's aim (it can be turned off in the cfg).
+- **Su-37 spawn collision fixed:** stations 4/7 moved under the nacelles so stores no longer clip the main gear.
+- **Su-27:** stations 4/7 moved inboard so the fuel tanks clear the main gear.
+- All other aircraft are unchanged from v1.0.
 
 ## Downloads
 
 | File | Size | Contents |
 |---|---|---|
-| `ru-jets-pack-v1.0.zip` | 59.6 MB | 8 jets, install guide, licences |
-| `ru-helos-pack-v1.0.zip` | 24.5 MB | 4 helicopters, install guide, licences |
+| `ru-jets-pack-v1.1.zip` | 59.6 MB | 8 jets, install guide, licences |
+| `ru-helos-pack-v1.1.zip` | 51.4 MB | 6 helicopters, install guide, licences |
 | `SHA256SUMS.txt` | 177 B | Checksums for both zips |
 
 ## Aircraft
@@ -41,6 +42,8 @@ Two standalone BepInEx mod packs that add Russian jets and helicopters to Nuclea
 | **Mi-24 Hind** | 8° cyclic disc tilt | animated | 6 | — |
 | **Ka-50 Black Shark** | 8° cyclic disc tilt (2 coaxial rotors) | animated | 4 | — |
 | **Ka-27 Helix** | 8° cyclic disc tilt (2 coaxial rotors) | fixed | — | — |
+| **Ka-52 Alligator** (new in v1.1) | 8° cyclic disc tilt (2 coaxial rotors) | animated (retractable) | 6 | — |
+| **Mi-28N Havoc** (new in v1.1) | 8° cyclic disc tilt | fixed | 4 + chin turret | — |
 
 ## Install
 1. Close the game. You need **BepInEx 5** installed.
@@ -50,6 +53,7 @@ Two standalone BepInEx mod packs that add Russian jets and helicopters to Nuclea
 Unit details and settings are in `README.md` inside each zip. Each aircraft writes `BepInEx/config/ila.nuclearoption.<unit>.cfg` (FCS jets also write `ila.nuclearoption.<unit>.fcs.cfg`).
 
 ## Changelog
+- **v1.1:** Added the Ka-52 Alligator and Mi-28N Havoc. Su-37 spawn collision fixed and Su-27 tank clearance fixed (stations 4/7 moved).
 - **v1.0:** First public release. Eight jets (Su-27, MiG-29, Su-25, T-50/Su-57 prototype, MiG-31, Su-34, MiG-23 MLD, Su-37) and four helicopters (Mi-8, Mi-24, Ka-50, Ka-27). Control surfaces, gear and stations as listed above. Advanced FCS kit compiled into each fighter jet's own plugin DLL.
 
 ---
@@ -68,6 +72,8 @@ Models are open-licensed community models. Each zip includes the licence texts i
 - **Mi-24 Hind:** Mil Mi-24 for FlightGear, by BARANGER Emmanuel (3D/FDM), Zel (FDM) and Raptor (guns system) ([FGMEMBERS/Mil-Mi-24](https://github.com/FGMEMBERS/Mil-Mi-24)), GPL-2.0
 - **Ka-50 Black Shark:** Kamov Ka-50 for FlightGear, by BARANGER Emmanuel (3D) ([FGMEMBERS/Ka-50](https://github.com/FGMEMBERS/Ka-50)), GPL-2.0
 - **Ka-27 Helix:** Kamov Ka-27 Soviet Military Helicopter by MaX3Dd ([Sketchfab](https://sketchfab.com/3d-models/kamov-ka-27-soviet-military-helicopter-054f00ec16eb4f1d94cd1b65324107d6)), CC BY 4.0
+- **Ka-52 Alligator:** Ka-52 Alligator - Animated, Re-textured Remix by xFORTUNAx ([Sketchfab](https://sketchfab.com/3d-models/ka-52-alligator-animated-re-textured-remix-823c5bc6161e47dfb987c9ef0256d52d)), a remix of maddex88's Ka-52, both CC BY 4.0
+- **Mi-28N Havoc:** Mi-28N Havoc by Rukh3D ([Sketchfab](https://sketchfab.com/3d-models/mi-28n-havoc-3e80c95bbadf46abbafba9d9a08afc68)), CC BY 4.0
 - **Advanced FCS kit** for Nuclear Option fixed-wing aircraft, by duythinh2022-ui: https://github.com/duythinh2022-ui/Advanced-FCS-kit-for-Nuclear-Options-fixed-wings-Aircraft.- Licensed under PolyForm Noncommercial 1.0.0. These packs are free.
   Required Notice: Copyright (c) 2026 duythinh2022-ui (https://github.com/duythinh2022-ui)
 
